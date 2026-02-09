@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions</title>
+</head>
+<body>
+    <h1>Admissions Process</h1>
+    <p>Welcome to the admissions page for our school. Here you will find all the information you need for the admissions process.</p>
+
+    <h2>Eligibility Criteria</h2>
+    <ul>
+        <li>Must be a resident of the district.</li>
+        <li>Previous academic records must be provided.</li>
+        <li>Meet the age requirements for the specified grade.</li>
+    </ul>
+
+    <h2>Required Documents</h2>
+    <ul>
+        <li>Birth certificate</li>
+        <li>Proof of residency</li>
+        <li>Previous report cards or transcripts</li>
+        <li>Completed application form</li>
+    </ul>
+
+    <h2>Online Application Form</h2>
+    <form action="/submit-application" method="POST">
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="grade">Grade Applying For:</label><br>
+        <input type="text" id="grade" name="grade" required><br><br>
+        <label for="documents">Upload Required Documents:</label><br>
+        <input type="file" id="documents" name="documents" multiple required><br><br>
+        <input type="submit" value="Submit Application">
+    </form>
+</body>
+</html>
